@@ -1,0 +1,295 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shabnam Saliyeva | My Personal Website</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #fff7fa;
+    color: #493743;
+}
+
+header {
+    background: #f5c6d8;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #8c4567;
+}
+
+nav a {
+    text-decoration: none;
+    color: #633b51;
+    margin-left: 20px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #d34d87;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #ffe5ef, #f9c4d9);
+}
+
+.hero h1 {
+    font-size: 55px;
+    color: #9c426c;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    max-width: 600px;
+    line-height: 1.7;
+}
+
+.hero button {
+    margin-top: 25px;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #a64d76;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.hero button:hover {
+    background: #813653;
+}
+
+section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 32px;
+    color: #a64d76;
+    margin-bottom: 30px;
+}
+
+.about {
+    line-height: 2;
+    font-size: 18px;
+    max-width: 750px;
+    margin: auto;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    padding: 28px;
+    border-radius: 20px;
+    width: 240px;
+    box-shadow: 0 5px 20px #eac5d5;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card .emoji {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    color: #a64d76;
+    margin-bottom: 10px;
+}
+
+.card p {
+    line-height: 1.6;
+}
+
+.goals {
+    background: #ffeaf1;
+}
+
+footer {
+    background: #a64d76;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+@media(max-width:600px) {
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+        display: inline-block;
+        font-size: 14px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">♡ Shabnam Saliyeva</div>
+    <nav>
+        <a href="#home">Bosh sahifa</a>
+        <a href="#about">Men haqimda</a>
+        <a href="#hobbies">Qiziqishlarim</a>
+        <a href="#goals">Maqsadlarim</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Salom! Men Shabnam ♡</h1>
+    <p>
+        Shaxsiy vebsaytimga xush kelibsiz!
+        Bu yerda men, qiziqishlarim, orzularim
+        va kelajakdagi maqsadlarim haqida bilib olishingiz mumkin.
+    </p>
+    <a href="#about">
+        <button>Men haqimda bilib oling</button>
+    </a>
+</div>
+
+<section id="about">
+    <h2>♡ Men haqimda</h2>
+    <div class="about">
+        <p>
+            Assalomu alaykum! Mening ismim <b>Shabnam</b>,
+            familiyam <b>Saliyeva</b>.
+        </p>
+        <p>
+            Men 2009-yil 4-martda tug'ilganman.
+            Men quvnoq, samimiy va yangi narsalarni
+            o'rganishni yaxshi ko'radigan insonman.
+        </p>
+        <p>
+            Do'stlarim bilan vaqt o'tkazish men uchun
+            juda yoqimli. Hayotda ko'plab orzularim
+            va ularga erishish uchun katta maqsadlarim bor.
+        </p>
+    </div>
+</section>
+
+<section id="hobbies">
+    <h2>♡ Sevimli mashg'ulotlarim</h2>
+    <div class="cards">
+
+        <div class="card">
+            <div class="emoji">🍳</div>
+            <h3>Ovqat pishirish</h3>
+            <p>Turli xil mazali taomlar tayyorlashni yaxshi ko'raman.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🎧</div>
+            <h3>Musiqa tinglash</h3>
+            <p>Musiqa tinglash menga yaxshi kayfiyat bag'ishlaydi.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">👭</div>
+            <h3>Do'stlarim</h3>
+            <p>Do'stlarim bilan vaqt o'tkazishni juda yaxshi ko'raman.</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>♡ Biladigan tillarim</h2>
+    <div class="cards">
+
+        <div class="card">
+            <div class="emoji">🇬🇧</div>
+            <h3>Ingliz tili</h3>
+            <p>B2 darajada</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🇷🇺</div>
+            <h3>Rus tili</h3>
+            <p>B1 darajada</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🇺🇿</div>
+            <h3>O'zbek tili</h3>
+            <p>Mukammal bilaman</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="goals" id="goals">
+    <h2>♡ Mening kelajakdagi maqsadlarim</h2>
+    <div class="cards">
+
+        <div class="card">
+            <div class="emoji">🚛</div>
+            <h3>Logist bo'lish</h3>
+            <p>Kelajakda yaxshi mutaxassis bo'lish va logistika sohasida ishlash.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">🎓</div>
+            <h3>Universitetga kirish</h3>
+            <p>O'zim xohlagan universitetga kirib, sifatli ta'lim olish.</p>
+        </div>
+
+        <div class="card">
+            <div class="emoji">✨</div>
+            <h3>Orzularimga erishish</h3>
+            <p>O'z ustimda ishlash va kelajakda muvaffaqiyatli inson bo'lish.</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <h3>♡ Shabnam Saliyeva ♡</h3>
+    <p>My life • My dreams • My future</p>
+    <p>© 2026 | Barcha huquqlar himoyalangan.</p>
+</footer>
+
+</body>
+</html>
